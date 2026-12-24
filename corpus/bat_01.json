@@ -1,0 +1,16 @@
+{
+  "id": "bat_01",
+  "url": "https://www.energy.gov/eere/grid-storage/lfp-sodium-lca-2025",
+  "title": "U.S. DOE Lifecycle Assessment of Grid-Scale LFP and Sodium-Ion Storage",
+  "published": "2025-09-14",
+  "robots_allowed": true,
+  "topic": "batteries",
+  "tags": [
+    "lifecycle",
+    "emissions",
+    "lfp",
+    "sodium-ion",
+    "carbon"
+  ],
+  "html": "<article><h1>DOE Lifecycle Assessment of Grid Storage</h1><p>Cradle-to-gate manufacturing emissions for utility-scale lithium iron phosphate (LFP) battery packs average 72 kg CO2e per kWh of storage capacity, whereas commercial layered-oxide sodium-ion packs average 58 kg CO2e per kWh due to eliminating lithium carbonate refining and copper anode current collectors. Over a 15-year grid-shifting lifecycle, both chemistries reduce net grid emissions by more than 65% when paired with solar generation.</p><p>Material extraction water consumption for sodium-ion cathodes is 41% lower than for brine-derived lithium carbonate, substantially lowering regional watershed stress in arid mining zones.</p></article>"
+}

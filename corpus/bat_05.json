@@ -1,0 +1,15 @@
+{
+  "id": "bat_05",
+  "url": "https://www.stanford.edu/precourt/storage/sodium-cycle-contradiction-2025",
+  "title": "Stanford Precourt Institute: Accelerated Degradation in Layered-Oxide Sodium-Ion Packs",
+  "published": "2025-07-10",
+  "robots_allowed": true,
+  "topic": "batteries",
+  "tags": [
+    "cycle-life",
+    "degradation",
+    "sodium-ion",
+    "contradiction"
+  ],
+  "html": "<article><h1>Accelerated Field Degradation in First-Gen Sodium-Ion Packs</h1><p>Contrary to optimistic lab claims of 4,200+ cycles, field telemetry from three pilot substations studied by Stanford researchers found first-generation layered-oxide sodium-ion packs degraded to 80% capacity after only 2,100 full equivalent cycles under high-rate frequency regulation.</p><p>Researchers attribute the gap to phase transitions in layered-oxide cathodes during rapid 1C charge-discharge swings, recommending polyanionic cathodes for high-cycle grid applications.</p></article>"
+}

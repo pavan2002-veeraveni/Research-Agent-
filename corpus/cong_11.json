@@ -1,0 +1,15 @@
+{
+  "id": "cong_11",
+  "url": "https://www.epa.gov/air/urban-traffic-pm25-tolling-2026",
+  "title": "EPA Air Quality Modeling for Urban Pricing Zones",
+  "published": "2026-01-19",
+  "robots_allowed": true,
+  "topic": "congestion",
+  "tags": [
+    "emissions",
+    "air-quality",
+    "health",
+    "congestion"
+  ],
+  "html": "<article><h1>Air Quality Health Co-Benefits</h1><p>Air-monitoring stations in cordon-priced districts recorded a 15% reduction in roadside nitrogen dioxide and a measurable 8% decline in pediatric asthma emergency visits within 36 months of implementation.</p></article>"
+}

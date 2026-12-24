@@ -1,0 +1,16 @@
+{
+  "id": "bat_02",
+  "url": "https://energy.mit.edu/research/sodium-ion-cycle-life-2026",
+  "title": "MIT Energy Initiative: Cycle Life & Thermal Performance of Utility Sodium-Ion Cells",
+  "published": "2026-02-18",
+  "robots_allowed": true,
+  "topic": "batteries",
+  "tags": [
+    "cycle-life",
+    "thermal",
+    "sodium-ion",
+    "grid",
+    "efficiency"
+  ],
+  "html": "<article><h1>Cycle Life and Thermal Stability of Sodium-Ion Grid Packs</h1><p>Independent laboratory cycling tests at MIT show commercial Prussian-white and polyanionic sodium-ion utility cells achieving 4,200 full equivalent cycles at 80% state-of-health retention, compared to 6,000 cycles for modern grid-grade LFP cells. Round-trip DC efficiency averages 87% for sodium-ion versus 92% for LFP.</p><p>However, sodium-ion cells retain 88% of rated discharge capacity at -20 degrees Celsius without auxiliary heating, whereas LFP cells drop below 65% capacity without active thermal conditioning, reducing parasitic HVAC loads in cold-climate substations.</p></article>"
+}

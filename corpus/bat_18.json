@@ -1,0 +1,15 @@
+{
+  "id": "bat_18",
+  "url": "https://www.anl.gov/es/greet-battery-model-2026",
+  "title": "Argonne National Laboratory GREET Model Update for Sodium-Ion",
+  "published": "2026-02-02",
+  "robots_allowed": true,
+  "topic": "batteries",
+  "tags": [
+    "lifecycle",
+    "emissions",
+    "greet",
+    "recycling"
+  ],
+  "html": "<article><h1>GREET Model Update</h1><p>Argonne's 2026 GREET lifecycle model estimates hard-carbon anode synthesis from biomass precursors reduces sodium-ion pack embodied carbon by an additional 14% compared to petroleum-coke hard carbon, bringing total manufacturing emissions down to 50 kg CO2e/kWh.</p></article>"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "ai_05",
+  "url": "https://www.owasp.org/projects/llm-code-supply-chain-2025",
+  "title": "OWASP Guidance on AI-Generated Package Hallucinations and Licensing",
+  "published": "2025-09-17",
+  "robots_allowed": true,
+  "topic": "ai_coding",
+  "tags": [
+    "security",
+    "slopsquatting",
+    "licensing",
+    "ai-coding"
+  ],
+  "html": "<article><h1>AI Package Hallucinations and Supply Chain Risk</h1><p>OWASP security researchers documented 'slopsquatting' attacks in which adversaries register non-existent package names frequently hallucinated by coding LLMs. Enforcing private artifact registries and lockfile verification eliminates over 98% of hallucinated-dependency execution risks.</p></article>"
+}

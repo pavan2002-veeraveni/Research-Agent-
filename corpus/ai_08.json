@@ -1,0 +1,15 @@
+{
+  "id": "ai_08",
+  "url": "https://www.cisa.gov/guidance/secure-ai-coding-2026",
+  "title": "CISA Secure Software Development Guidance for AI Code Generation",
+  "published": "2026-01-12",
+  "robots_allowed": true,
+  "topic": "ai_coding",
+  "tags": [
+    "security",
+    "governance",
+    "ai-coding",
+    "enterprise"
+  ],
+  "html": "<article><h1>CISA Secure AI Coding Governance</h1><p>CISA recommends treating AI coding assistants as untrusted third-party contributors: disable training-data telemetry on proprietary repositories, run automated secret scanning pre-commit, and require human architectural sign-off on authentication and cryptography modules.</p></article>"
+}

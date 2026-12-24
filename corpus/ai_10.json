@@ -1,0 +1,13 @@
+{
+  "id": "ai_10",
+  "url": "https://internal-bench-closed.com/secret/ai-metrics",
+  "title": "Closed Benchmark",
+  "published": "2026-02-01",
+  "robots_allowed": false,
+  "topic": "ai_coding",
+  "tags": [
+    "robots-denied",
+    "ai-coding"
+  ],
+  "html": "<article><h1>Denied</h1><p>Disallowed by robots.txt.</p></article>"
+}

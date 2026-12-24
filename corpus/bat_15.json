@@ -1,0 +1,15 @@
+{
+  "id": "bat_15",
+  "url": "https://www.epri.com/research/bess-round-trip-efficiency-2025",
+  "title": "EPRI Field Telemetry on Utility BESS Round-Trip Efficiency",
+  "published": "2025-11-18",
+  "robots_allowed": true,
+  "topic": "batteries",
+  "tags": [
+    "efficiency",
+    "grid-integration",
+    "lfp",
+    "sodium-ion"
+  ],
+  "html": "<article><h1>Utility BESS Round-Trip Efficiency</h1><p>Across 42 monitored utility substations, AC-to-AC round-trip efficiency including inverter and cooling losses averaged 85.4% for LFP installations and 81.2% for early sodium-ion deployments, though cold-weather sites narrowed the gap to 1.5 percentage points.</p></article>"
+}

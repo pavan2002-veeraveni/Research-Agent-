@@ -1,0 +1,15 @@
+{
+  "id": "bat_06",
+  "url": "https://www.epa.gov/hw/battery-recycling-profitability-2025",
+  "title": "EPA Assessment of Direct Recycling Profitability for LFP Storage",
+  "published": "2025-10-11",
+  "robots_allowed": true,
+  "topic": "batteries",
+  "tags": [
+    "recycling",
+    "economics",
+    "lfp",
+    "contradiction"
+  ],
+  "html": "<article><h1>Direct Recycling Profitability for Stationary LFP</h1><p>Unlike conventional hydrometallurgical shredding that operates at a net loss, pilot direct-recycling facilities audited by the EPA achieved a positive net operating margin of 12 USD per kWh on end-of-life stationary LFP modules by relithiating intact cathode crystal structures without acid leaching.</p><p>Direct recycling also cuts chemical reagent waste by 70% compared to pyrometallurgical and hydrometallurgical flowsheets.</p></article>"
+}

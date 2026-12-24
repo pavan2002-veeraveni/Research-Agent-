@@ -1,0 +1,287 @@
+{
+  "run_id": "483955a4-8766-4e7b-a22b-b0bc4dbeb2a1",
+  "question": "How effective are congestion pricing policies in reducing urban traffic emissions and funding public transit across major cities?",
+  "mode": "corpus",
+  "resolution_rule": "report_both",
+  "metrics": {
+    "wall_time_ms": 303,
+    "input_tokens": 6482,
+    "output_tokens": 1920,
+    "total_cost_usd": 0.002124
+  },
+  "coverage_before": {
+    "congestion pricing traffic volume and tailpipe emissions reductions London Stockholm Singapore NYC": {
+      "independent_sources": 2,
+      "origins": [
+        "columbia.edu",
+        "dot.gov"
+      ],
+      "covered": true
+    },
+    "public transit revenue funding bus speed and municipal bond leverage from congestion tolls": {
+      "independent_sources": 2,
+      "origins": [
+        "dot.gov",
+        "mit.edu"
+      ],
+      "covered": true
+    },
+    "distributional equity and small business retail freight impacts of urban cordon pricing": {
+      "independent_sources": 2,
+      "origins": [
+        "brookings.edu",
+        "urbancommerce-forum.org"
+      ],
+      "covered": true
+    },
+    "emissions spillover on peripheral ring roads and air quality asthma health co-benefits": {
+      "independent_sources": 2,
+      "origins": [
+        "epa.gov",
+        "oecd.org"
+      ],
+      "covered": true
+    },
+    "dynamic satellite road pricing ERP performance and public approval trends over time": {
+      "independent_sources": 2,
+      "origins": [
+        "kth.se",
+        "lta.gov.sg"
+      ],
+      "covered": true
+    }
+  },
+  "coverage_after": {
+    "congestion pricing traffic volume and tailpipe emissions reductions London Stockholm Singapore NYC": {
+      "independent_sources": 2,
+      "origins": [
+        "columbia.edu",
+        "dot.gov"
+      ],
+      "covered": true
+    },
+    "public transit revenue funding bus speed and municipal bond leverage from congestion tolls": {
+      "independent_sources": 2,
+      "origins": [
+        "dot.gov",
+        "mit.edu"
+      ],
+      "covered": true
+    },
+    "distributional equity and small business retail freight impacts of urban cordon pricing": {
+      "independent_sources": 2,
+      "origins": [
+        "brookings.edu",
+        "urbancommerce-forum.org"
+      ],
+      "covered": true
+    },
+    "emissions spillover on peripheral ring roads and air quality asthma health co-benefits": {
+      "independent_sources": 2,
+      "origins": [
+        "epa.gov",
+        "oecd.org"
+      ],
+      "covered": true
+    },
+    "dynamic satellite road pricing ERP performance and public approval trends over time": {
+      "independent_sources": 2,
+      "origins": [
+        "kth.se",
+        "lta.gov.sg"
+      ],
+      "covered": true
+    }
+  },
+  "verification": {
+    "passed": true,
+    "total_citations": 9,
+    "failure_count": 0
+  },
+  "steps": [
+    {
+      "step": 1,
+      "stage": "planning",
+      "action": "decompose_question",
+      "input": {
+        "question": "How effective are congestion pricing policies in reducing urban traffic emissions and funding public transit across major cities?",
+        "n": 5
+      },
+      "output": {
+        "queries": [
+          "congestion pricing traffic volume and tailpipe emissions reductions London Stockholm Singapore NYC",
+          "public transit revenue funding bus speed and municipal bond leverage from congestion tolls",
+          "distributional equity and small business retail freight impacts of urban cordon pricing",
+          "emissions spillover on peripheral ring roads and air quality asthma health co-benefits",
+          "dynamic satellite road pricing ERP performance and public approval trends over time"
+        ]
+      },
+      "latency_ms": 0
+    },
+    {
+      "step": 2,
+      "stage": "fetching",
+      "action": "initial_retrieval",
+      "input": {
+        "queries": 5
+      },
+      "output": {
+        "fetched_urls": 9,
+        "gaps_before": [],
+        "coverage_before": {
+          "congestion pricing traffic volume and tailpipe emissions reductions London Stockholm Singapore NYC": {
+            "independent_sources": 2,
+            "origins": [
+              "columbia.edu",
+              "dot.gov"
+            ],
+            "covered": true
+          },
+          "public transit revenue funding bus speed and municipal bond leverage from congestion tolls": {
+            "independent_sources": 2,
+            "origins": [
+              "dot.gov",
+              "mit.edu"
+            ],
+            "covered": true
+          },
+          "distributional equity and small business retail freight impacts of urban cordon pricing": {
+            "independent_sources": 2,
+            "origins": [
+              "brookings.edu",
+              "urbancommerce-forum.org"
+            ],
+            "covered": true
+          },
+          "emissions spillover on peripheral ring roads and air quality asthma health co-benefits": {
+            "independent_sources": 2,
+            "origins": [
+              "epa.gov",
+              "oecd.org"
+            ],
+            "covered": true
+          },
+          "dynamic satellite road pricing ERP performance and public approval trends over time": {
+            "independent_sources": 2,
+            "origins": [
+              "kth.se",
+              "lta.gov.sg"
+            ],
+            "covered": true
+          }
+        }
+      },
+      "latency_ms": 115
+    },
+    {
+      "step": 3,
+      "stage": "fetching",
+      "action": "gap_requery",
+      "input": {
+        "gaps_before": [],
+        "refinements": {}
+      },
+      "output": {
+        "gaps_after": [],
+        "coverage_after": {
+          "congestion pricing traffic volume and tailpipe emissions reductions London Stockholm Singapore NYC": {
+            "independent_sources": 2,
+            "origins": [
+              "columbia.edu",
+              "dot.gov"
+            ],
+            "covered": true
+          },
+          "public transit revenue funding bus speed and municipal bond leverage from congestion tolls": {
+            "independent_sources": 2,
+            "origins": [
+              "dot.gov",
+              "mit.edu"
+            ],
+            "covered": true
+          },
+          "distributional equity and small business retail freight impacts of urban cordon pricing": {
+            "independent_sources": 2,
+            "origins": [
+              "brookings.edu",
+              "urbancommerce-forum.org"
+            ],
+            "covered": true
+          },
+          "emissions spillover on peripheral ring roads and air quality asthma health co-benefits": {
+            "independent_sources": 2,
+            "origins": [
+              "epa.gov",
+              "oecd.org"
+            ],
+            "covered": true
+          },
+          "dynamic satellite road pricing ERP performance and public approval trends over time": {
+            "independent_sources": 2,
+            "origins": [
+              "kth.se",
+              "lta.gov.sg"
+            ],
+            "covered": true
+          }
+        },
+        "total_spans": 9
+      },
+      "latency_ms": 29
+    },
+    {
+      "step": 4,
+      "stage": "triaging",
+      "action": "score_and_detect_conflicts",
+      "input": {
+        "total_sources": 9,
+        "claims": 12
+      },
+      "output": {
+        "retained_sources": 9,
+        "dropped_sources": 0,
+        "contradictions_found": 1
+      },
+      "latency_ms": 60
+    },
+    {
+      "step": 5,
+      "stage": "reviewing",
+      "action": "adversarial_review",
+      "input": {
+        "findings_checked": 5
+      },
+      "output": {
+        "survived": 4,
+        "total": 5
+      },
+      "latency_ms": 32
+    },
+    {
+      "step": 6,
+      "stage": "synthesizing",
+      "action": "generate_brief",
+      "input": {
+        "findings": 5,
+        "contradictions": 1
+      },
+      "output": {
+        "brief_chars": 5372
+      },
+      "latency_ms": 0
+    },
+    {
+      "step": 7,
+      "stage": "verifying",
+      "action": "verify_citations",
+      "input": {
+        "citations_checked": 9
+      },
+      "output": {
+        "passed": true,
+        "failures": 0
+      },
+      "latency_ms": 5
+    }
+  ]
+}

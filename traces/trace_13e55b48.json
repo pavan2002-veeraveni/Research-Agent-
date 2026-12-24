@@ -1,0 +1,295 @@
+{
+  "run_id": "13e55b48-b93a-430f-ac28-b1c0fcc893bc",
+  "question": "What are the lifecycle emissions, grid-integration impacts, and recycling economics of utility-scale lithium-ion vs. sodium-ion batteries?",
+  "mode": "corpus",
+  "resolution_rule": "report_both",
+  "metrics": {
+    "wall_time_ms": 3604,
+    "input_tokens": 7149,
+    "output_tokens": 2040,
+    "total_cost_usd": 0.002296
+  },
+  "coverage_before": {
+    "lifecycle cradle-to-gate carbon emissions utility-scale LFP vs sodium-ion batteries": {
+      "independent_sources": 2,
+      "origins": [
+        "energy.gov",
+        "nature.org"
+      ],
+      "covered": true
+    },
+    "cycle life degradation and thermal performance utility sodium-ion vs LFP batteries": {
+      "independent_sources": 2,
+      "origins": [
+        "mit.edu",
+        "stanford.edu"
+      ],
+      "covered": true
+    },
+    "grid-integration impacts round-trip efficiency and substation footprint LFP vs sodium-ion": {
+      "independent_sources": 1,
+      "origins": [
+        "mit.edu"
+      ],
+      "covered": false
+    },
+    "hydrometallurgical and direct recycling economics recovery rates stationary LFP sodium-ion": {
+      "independent_sources": 2,
+      "origins": [
+        "epa.gov",
+        "nrel.gov"
+      ],
+      "covered": true
+    },
+    "installed capital costs supply chain critical minerals sodium-ion vs LFP grid storage": {
+      "independent_sources": 2,
+      "origins": [
+        "iea.org",
+        "oxford.edu"
+      ],
+      "covered": true
+    }
+  },
+  "coverage_after": {
+    "lifecycle cradle-to-gate carbon emissions utility-scale LFP vs sodium-ion batteries": {
+      "independent_sources": 2,
+      "origins": [
+        "energy.gov",
+        "nature.org"
+      ],
+      "covered": true
+    },
+    "cycle life degradation and thermal performance utility sodium-ion vs LFP batteries": {
+      "independent_sources": 2,
+      "origins": [
+        "mit.edu",
+        "stanford.edu"
+      ],
+      "covered": true
+    },
+    "grid-integration impacts round-trip efficiency and substation footprint LFP vs sodium-ion": {
+      "independent_sources": 4,
+      "origins": [
+        "iea.org",
+        "irena.org",
+        "mit.edu",
+        "sandia.gov"
+      ],
+      "covered": true
+    },
+    "hydrometallurgical and direct recycling economics recovery rates stationary LFP sodium-ion": {
+      "independent_sources": 2,
+      "origins": [
+        "epa.gov",
+        "nrel.gov"
+      ],
+      "covered": true
+    },
+    "installed capital costs supply chain critical minerals sodium-ion vs LFP grid storage": {
+      "independent_sources": 2,
+      "origins": [
+        "iea.org",
+        "oxford.edu"
+      ],
+      "covered": true
+    }
+  },
+  "verification": {
+    "passed": true,
+    "total_citations": 11,
+    "failure_count": 0
+  },
+  "steps": [
+    {
+      "step": 1,
+      "stage": "planning",
+      "action": "decompose_question",
+      "input": {
+        "question": "What are the lifecycle emissions, grid-integration impacts, and recycling economics of utility-scale lithium-ion vs. sodium-ion batteries?",
+        "n": 5
+      },
+      "output": {
+        "queries": [
+          "lifecycle cradle-to-gate carbon emissions utility-scale LFP vs sodium-ion batteries",
+          "cycle life degradation and thermal performance utility sodium-ion vs LFP batteries",
+          "grid-integration impacts round-trip efficiency and substation footprint LFP vs sodium-ion",
+          "hydrometallurgical and direct recycling economics recovery rates stationary LFP sodium-ion",
+          "installed capital costs supply chain critical minerals sodium-ion vs LFP grid storage"
+        ]
+      },
+      "latency_ms": 0
+    },
+    {
+      "step": 2,
+      "stage": "fetching",
+      "action": "initial_retrieval",
+      "input": {
+        "queries": 5
+      },
+      "output": {
+        "fetched_urls": 9,
+        "gaps_before": [
+          "grid-integration impacts round-trip efficiency and substation footprint LFP vs sodium-ion"
+        ],
+        "coverage_before": {
+          "lifecycle cradle-to-gate carbon emissions utility-scale LFP vs sodium-ion batteries": {
+            "independent_sources": 2,
+            "origins": [
+              "energy.gov",
+              "nature.org"
+            ],
+            "covered": true
+          },
+          "cycle life degradation and thermal performance utility sodium-ion vs LFP batteries": {
+            "independent_sources": 2,
+            "origins": [
+              "mit.edu",
+              "stanford.edu"
+            ],
+            "covered": true
+          },
+          "grid-integration impacts round-trip efficiency and substation footprint LFP vs sodium-ion": {
+            "independent_sources": 1,
+            "origins": [
+              "mit.edu"
+            ],
+            "covered": false
+          },
+          "hydrometallurgical and direct recycling economics recovery rates stationary LFP sodium-ion": {
+            "independent_sources": 2,
+            "origins": [
+              "epa.gov",
+              "nrel.gov"
+            ],
+            "covered": true
+          },
+          "installed capital costs supply chain critical minerals sodium-ion vs LFP grid storage": {
+            "independent_sources": 2,
+            "origins": [
+              "iea.org",
+              "oxford.edu"
+            ],
+            "covered": true
+          }
+        }
+      },
+      "latency_ms": 2448
+    },
+    {
+      "step": 3,
+      "stage": "fetching",
+      "action": "gap_requery",
+      "input": {
+        "gaps_before": [
+          "grid-integration impacts round-trip efficiency and substation footprint LFP vs sodium-ion"
+        ],
+        "refinements": {
+          "grid-integration impacts round-trip efficiency and substation footprint LFP vs sodium-ion": "grid-integration impacts round-trip efficiency and substation footprint LFP vs sodium-ion empirical data government university report"
+        }
+      },
+      "output": {
+        "gaps_after": [],
+        "coverage_after": {
+          "lifecycle cradle-to-gate carbon emissions utility-scale LFP vs sodium-ion batteries": {
+            "independent_sources": 2,
+            "origins": [
+              "energy.gov",
+              "nature.org"
+            ],
+            "covered": true
+          },
+          "cycle life degradation and thermal performance utility sodium-ion vs LFP batteries": {
+            "independent_sources": 2,
+            "origins": [
+              "mit.edu",
+              "stanford.edu"
+            ],
+            "covered": true
+          },
+          "grid-integration impacts round-trip efficiency and substation footprint LFP vs sodium-ion": {
+            "independent_sources": 4,
+            "origins": [
+              "iea.org",
+              "irena.org",
+              "mit.edu",
+              "sandia.gov"
+            ],
+            "covered": true
+          },
+          "hydrometallurgical and direct recycling economics recovery rates stationary LFP sodium-ion": {
+            "independent_sources": 2,
+            "origins": [
+              "epa.gov",
+              "nrel.gov"
+            ],
+            "covered": true
+          },
+          "installed capital costs supply chain critical minerals sodium-ion vs LFP grid storage": {
+            "independent_sources": 2,
+            "origins": [
+              "iea.org",
+              "oxford.edu"
+            ],
+            "covered": true
+          }
+        },
+        "total_spans": 11
+      },
+      "latency_ms": 532
+    },
+    {
+      "step": 4,
+      "stage": "triaging",
+      "action": "score_and_detect_conflicts",
+      "input": {
+        "total_sources": 11,
+        "claims": 21
+      },
+      "output": {
+        "retained_sources": 10,
+        "dropped_sources": 1,
+        "contradictions_found": 2
+      },
+      "latency_ms": 329
+    },
+    {
+      "step": 5,
+      "stage": "reviewing",
+      "action": "adversarial_review",
+      "input": {
+        "findings_checked": 5
+      },
+      "output": {
+        "survived": 2,
+        "total": 5
+      },
+      "latency_ms": 99
+    },
+    {
+      "step": 6,
+      "stage": "synthesizing",
+      "action": "generate_brief",
+      "input": {
+        "findings": 5,
+        "contradictions": 2
+      },
+      "output": {
+        "brief_chars": 7070
+      },
+      "latency_ms": 0
+    },
+    {
+      "step": 7,
+      "stage": "verifying",
+      "action": "verify_citations",
+      "input": {
+        "citations_checked": 11
+      },
+      "output": {
+        "passed": true,
+        "failures": 0
+      },
+      "latency_ms": 24
+    }
+  ]
+}

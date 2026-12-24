@@ -1,0 +1,13 @@
+{
+  "id": "supp_13",
+  "url": "https://www.oxford.edu/cs/llm-unit-testing-2025",
+  "title": "Oxford CS Automated Test Generation Study",
+  "published": "2025-09-03",
+  "robots_allowed": true,
+  "topic": "ai_coding",
+  "tags": [
+    "ai_coding",
+    "supplemental"
+  ],
+  "html": "<article><h1>Oxford CS Automated Test Generation Study</h1><p>AI-generated unit test suites increased branch coverage by 19 percentage points across legacy Java services, though 15% of initial tests required human assertion refinement.</p></article>"
+}

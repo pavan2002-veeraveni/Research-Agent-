@@ -1,0 +1,13 @@
+{
+  "id": "supp_02",
+  "url": "https://www.pnnl.gov/grid/bess-degradation-2025",
+  "title": "PNNL Grid Storage Degradation Benchmarks",
+  "published": "2025-07-23",
+  "robots_allowed": true,
+  "topic": "batteries",
+  "tags": [
+    "batteries",
+    "supplemental"
+  ],
+  "html": "<article><h1>PNNL Grid Storage Degradation Benchmarks</h1><p>Pacific Northwest National Laboratory testing shows depth-of-discharge limits of 80% extend stationary LFP calendar life beyond 18 years in temperate climates.</p></article>"
+}

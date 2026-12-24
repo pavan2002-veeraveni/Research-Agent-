@@ -1,0 +1,17 @@
+{
+  "id": "bat_03",
+  "url": "https://www.iea.org/reports/grid-battery-storage-economics-2025",
+  "title": "IEA Grid-Scale Battery Storage Supply Chain and Cost Report",
+  "published": "2025-11-05",
+  "robots_allowed": true,
+  "topic": "batteries",
+  "tags": [
+    "cost",
+    "economics",
+    "grid",
+    "sodium-ion",
+    "lfp",
+    "supply-chain"
+  ],
+  "html": "<article><h1>Grid-Scale Storage Economics</h1><p>Installed turnkey capital costs for 4-hour utility LFP systems reached 215 USD per kWh in late 2025. First-generation sodium-ion container systems are currently priced at 195 to 230 USD per kWh due to smaller gigafactory scale, but bill-of-materials analysis projects sodium-ion cell costs falling 24% below LFP once annual sodium-ion manufacturing exceeds 100 GWh.</p><p>Grid-integration studies across ERCOT and CAISO show 4-hour battery installations curtail peak gas-peaker dispatch by 32% during evening ramps.</p></article>"
+}

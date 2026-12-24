@@ -1,0 +1,16 @@
+{
+  "id": "bat_13",
+  "url": "https://www.sandia.gov/ess/safety-thermal-runaway-2025",
+  "title": "Sandia National Labs: Thermal Runaway Comparison of LFP and Na-Ion",
+  "published": "2025-05-20",
+  "robots_allowed": true,
+  "topic": "batteries",
+  "tags": [
+    "safety",
+    "thermal",
+    "grid-integration",
+    "sodium-ion",
+    "lfp"
+  ],
+  "html": "<article><h1>Thermal Runaway Comparison</h1><p>Nail-penetration and overcharge abuse testing at Sandia National Laboratories shows both LFP and sodium-ion cells exhibit substantially higher thermal runaway onset temperatures (above 240 degrees Celsius) than NMC chemistries, cutting fire-suppression spacing requirements in urban BESS sites.</p></article>"
+}

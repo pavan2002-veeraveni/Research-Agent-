@@ -1,0 +1,14 @@
+{
+  "id": "bat_17",
+  "url": "https://www.ieee.org/standards/grid-storage-dispatch-2025",
+  "title": "IEEE Power & Energy Society: Multi-Duration Storage Dispatch",
+  "published": "2025-09-30",
+  "robots_allowed": true,
+  "topic": "batteries",
+  "tags": [
+    "grid-integration",
+    "dispatch",
+    "hybrid"
+  ],
+  "html": "<article><h1>Hybrid LFP and Sodium-Ion Dispatch</h1><p>Co-locating high-efficiency LFP racks for daily arbitrage with cold-tolerant sodium-ion racks for winter peak shaving lowers total substation levelized cost of storage (LCOS) by 7% in northern grids.</p></article>"
+}

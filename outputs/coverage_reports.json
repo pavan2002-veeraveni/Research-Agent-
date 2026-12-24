@@ -1,0 +1,290 @@
+{
+  "What are the lifecycle emissions, grid-integration impacts, and recycling economics of utility-scale lithium-ion vs. sodium-ion batteries?": {
+    "sub_queries": [
+      "lifecycle cradle-to-gate carbon emissions utility-scale LFP vs sodium-ion batteries",
+      "cycle life degradation and thermal performance utility sodium-ion vs LFP batteries",
+      "grid-integration impacts round-trip efficiency and substation footprint LFP vs sodium-ion",
+      "hydrometallurgical and direct recycling economics recovery rates stationary LFP sodium-ion",
+      "installed capital costs supply chain critical minerals sodium-ion vs LFP grid storage"
+    ],
+    "gaps_before": [],
+    "refinements": {},
+    "coverage_before": {
+      "lifecycle cradle-to-gate carbon emissions utility-scale LFP vs sodium-ion batteries": {
+        "independent_sources": 2,
+        "origins": [
+          "energy.gov",
+          "nature.org"
+        ],
+        "covered": true
+      },
+      "cycle life degradation and thermal performance utility sodium-ion vs LFP batteries": {
+        "independent_sources": 2,
+        "origins": [
+          "mit.edu",
+          "stanford.edu"
+        ],
+        "covered": true
+      },
+      "grid-integration impacts round-trip efficiency and substation footprint LFP vs sodium-ion": {
+        "independent_sources": 2,
+        "origins": [
+          "epri.com",
+          "mit.edu"
+        ],
+        "covered": true
+      },
+      "hydrometallurgical and direct recycling economics recovery rates stationary LFP sodium-ion": {
+        "independent_sources": 2,
+        "origins": [
+          "epa.gov",
+          "nrel.gov"
+        ],
+        "covered": true
+      },
+      "installed capital costs supply chain critical minerals sodium-ion vs LFP grid storage": {
+        "independent_sources": 2,
+        "origins": [
+          "iea.org",
+          "oxford.edu"
+        ],
+        "covered": true
+      }
+    },
+    "coverage_after": {
+      "lifecycle cradle-to-gate carbon emissions utility-scale LFP vs sodium-ion batteries": {
+        "independent_sources": 2,
+        "origins": [
+          "energy.gov",
+          "nature.org"
+        ],
+        "covered": true
+      },
+      "cycle life degradation and thermal performance utility sodium-ion vs LFP batteries": {
+        "independent_sources": 2,
+        "origins": [
+          "mit.edu",
+          "stanford.edu"
+        ],
+        "covered": true
+      },
+      "grid-integration impacts round-trip efficiency and substation footprint LFP vs sodium-ion": {
+        "independent_sources": 2,
+        "origins": [
+          "epri.com",
+          "mit.edu"
+        ],
+        "covered": true
+      },
+      "hydrometallurgical and direct recycling economics recovery rates stationary LFP sodium-ion": {
+        "independent_sources": 2,
+        "origins": [
+          "epa.gov",
+          "nrel.gov"
+        ],
+        "covered": true
+      },
+      "installed capital costs supply chain critical minerals sodium-ion vs LFP grid storage": {
+        "independent_sources": 2,
+        "origins": [
+          "iea.org",
+          "oxford.edu"
+        ],
+        "covered": true
+      }
+    },
+    "gaps_after": []
+  },
+  "How effective are congestion pricing policies in reducing urban traffic emissions and funding public transit across major cities?": {
+    "sub_queries": [
+      "congestion pricing traffic volume and tailpipe emissions reductions London Stockholm Singapore NYC",
+      "public transit revenue funding bus speed and municipal bond leverage from congestion tolls",
+      "distributional equity and small business retail freight impacts of urban cordon pricing",
+      "emissions spillover on peripheral ring roads and air quality asthma health co-benefits",
+      "dynamic satellite road pricing ERP performance and public approval trends over time"
+    ],
+    "gaps_before": [],
+    "refinements": {},
+    "coverage_before": {
+      "congestion pricing traffic volume and tailpipe emissions reductions London Stockholm Singapore NYC": {
+        "independent_sources": 2,
+        "origins": [
+          "columbia.edu",
+          "dot.gov"
+        ],
+        "covered": true
+      },
+      "public transit revenue funding bus speed and municipal bond leverage from congestion tolls": {
+        "independent_sources": 2,
+        "origins": [
+          "dot.gov",
+          "mit.edu"
+        ],
+        "covered": true
+      },
+      "distributional equity and small business retail freight impacts of urban cordon pricing": {
+        "independent_sources": 2,
+        "origins": [
+          "brookings.edu",
+          "urbancommerce-forum.org"
+        ],
+        "covered": true
+      },
+      "emissions spillover on peripheral ring roads and air quality asthma health co-benefits": {
+        "independent_sources": 2,
+        "origins": [
+          "epa.gov",
+          "oecd.org"
+        ],
+        "covered": true
+      },
+      "dynamic satellite road pricing ERP performance and public approval trends over time": {
+        "independent_sources": 2,
+        "origins": [
+          "kth.se",
+          "lta.gov.sg"
+        ],
+        "covered": true
+      }
+    },
+    "coverage_after": {
+      "congestion pricing traffic volume and tailpipe emissions reductions London Stockholm Singapore NYC": {
+        "independent_sources": 2,
+        "origins": [
+          "columbia.edu",
+          "dot.gov"
+        ],
+        "covered": true
+      },
+      "public transit revenue funding bus speed and municipal bond leverage from congestion tolls": {
+        "independent_sources": 2,
+        "origins": [
+          "dot.gov",
+          "mit.edu"
+        ],
+        "covered": true
+      },
+      "distributional equity and small business retail freight impacts of urban cordon pricing": {
+        "independent_sources": 2,
+        "origins": [
+          "brookings.edu",
+          "urbancommerce-forum.org"
+        ],
+        "covered": true
+      },
+      "emissions spillover on peripheral ring roads and air quality asthma health co-benefits": {
+        "independent_sources": 2,
+        "origins": [
+          "epa.gov",
+          "oecd.org"
+        ],
+        "covered": true
+      },
+      "dynamic satellite road pricing ERP performance and public approval trends over time": {
+        "independent_sources": 2,
+        "origins": [
+          "kth.se",
+          "lta.gov.sg"
+        ],
+        "covered": true
+      }
+    },
+    "gaps_after": []
+  },
+  "What are the measurable productivity, code-quality, and security trade-offs of AI coding assistants in enterprise software engineering?": {
+    "sub_queries": [
+      "enterprise developer productivity pull request velocity randomized studies AI coding assistants",
+      "code quality churn duplication and automated DevSecOps guardrail impacts with AI coding tools",
+      "security vulnerabilities CWE rates SAST gates and slopsquatting package hallucinations",
+      "code review bottlenecks PR size inflation and onboarding velocity with coding agents",
+      "enterprise governance licensing compliance and CISA secure AI software development guidance"
+    ],
+    "gaps_before": [],
+    "refinements": {},
+    "coverage_before": {
+      "enterprise developer productivity pull request velocity randomized studies AI coding assistants": {
+        "independent_sources": 2,
+        "origins": [
+          "mit.edu",
+          "stanford.edu"
+        ],
+        "covered": true
+      },
+      "code quality churn duplication and automated DevSecOps guardrail impacts with AI coding tools": {
+        "independent_sources": 2,
+        "origins": [
+          "acm.org",
+          "cmu.edu"
+        ],
+        "covered": true
+      },
+      "security vulnerabilities CWE rates SAST gates and slopsquatting package hallucinations": {
+        "independent_sources": 2,
+        "origins": [
+          "nist.gov",
+          "owasp.org"
+        ],
+        "covered": true
+      },
+      "code review bottlenecks PR size inflation and onboarding velocity with coding agents": {
+        "independent_sources": 2,
+        "origins": [
+          "ieee.org",
+          "mit.edu"
+        ],
+        "covered": true
+      },
+      "enterprise governance licensing compliance and CISA secure AI software development guidance": {
+        "independent_sources": 2,
+        "origins": [
+          "cisa.gov",
+          "owasp.org"
+        ],
+        "covered": true
+      }
+    },
+    "coverage_after": {
+      "enterprise developer productivity pull request velocity randomized studies AI coding assistants": {
+        "independent_sources": 2,
+        "origins": [
+          "mit.edu",
+          "stanford.edu"
+        ],
+        "covered": true
+      },
+      "code quality churn duplication and automated DevSecOps guardrail impacts with AI coding tools": {
+        "independent_sources": 2,
+        "origins": [
+          "acm.org",
+          "cmu.edu"
+        ],
+        "covered": true
+      },
+      "security vulnerabilities CWE rates SAST gates and slopsquatting package hallucinations": {
+        "independent_sources": 2,
+        "origins": [
+          "nist.gov",
+          "owasp.org"
+        ],
+        "covered": true
+      },
+      "code review bottlenecks PR size inflation and onboarding velocity with coding agents": {
+        "independent_sources": 2,
+        "origins": [
+          "ieee.org",
+          "mit.edu"
+        ],
+        "covered": true
+      },
+      "enterprise governance licensing compliance and CISA secure AI software development guidance": {
+        "independent_sources": 2,
+        "origins": [
+          "cisa.gov",
+          "owasp.org"
+        ],
+        "covered": true
+      }
+    },
+    "gaps_after": []
+  }
+}

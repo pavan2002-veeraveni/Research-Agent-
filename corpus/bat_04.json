@@ -1,0 +1,16 @@
+{
+  "id": "bat_04",
+  "url": "https://www.nrel.gov/docs/fy26/battery-recycling-recovery-rates",
+  "title": "NREL Hydrometallurgical Recycling Economics for Stationary Batteries",
+  "published": "2026-01-22",
+  "robots_allowed": true,
+  "topic": "batteries",
+  "tags": [
+    "recycling",
+    "economics",
+    "recovery",
+    "lfp",
+    "sodium-ion"
+  ],
+  "html": "<article><h1>Stationary Battery Recycling Economics</h1><p>NREL technoeconomic modeling demonstrates that hydrometallurgical recycling of LFP batteries recovers 91% of lithium and 96% of iron-phosphate precursor material, yet operates at a net processing deficit of 18 USD per kWh without tipping fees because LFP contains no high-value cobalt or nickel.</p><p>For sodium-ion cells, direct cathode regeneration and aluminum current collector recovery lower mechanical shredding costs by 22%, but low intrinsic raw material value means recycling requires extended producer responsibility (EPR) mandates to break even.</p></article>"
+}

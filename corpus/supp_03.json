@@ -1,0 +1,13 @@
+{
+  "id": "supp_03",
+  "url": "https://www.fraunhofer.org/ise/battery-lca-europe-2025",
+  "title": "Fraunhofer ISE European Battery LCA",
+  "published": "2025-08-05",
+  "robots_allowed": true,
+  "topic": "batteries",
+  "tags": [
+    "batteries",
+    "supplemental"
+  ],
+  "html": "<article><h1>Fraunhofer ISE European Battery LCA</h1><p>European gigafactories powered by hydro and wind achieve 48 kg CO2e/kWh for LFP and 41 kg CO2e/kWh for sodium-ion cell assembly.</p></article>"
+}

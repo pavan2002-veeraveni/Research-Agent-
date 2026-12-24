@@ -1,0 +1,16 @@
+{
+  "id": "ai_03",
+  "url": "https://www.acm.org/publications/code-churn-ai-assistants-2025",
+  "title": "ACM Empirical Software Engineering: Code Churn and Maintainability Under AI Assistance",
+  "published": "2025-10-05",
+  "robots_allowed": true,
+  "topic": "ai_coding",
+  "tags": [
+    "code-quality",
+    "churn",
+    "maintainability",
+    "ai-coding",
+    "contradiction"
+  ],
+  "html": "<article><h1>Code Churn and Duplication Trends</h1><p>Analysis of 180 million lines of enterprise code published in ACM found that repositories with heavy AI autocomplete adoption experienced a 34% increase in 14-day code churn (lines reverted or rewritten within two weeks) and a 2.1x rise in copy-pasted code blocks compared to pre-AI baselines.</p></article>"
+}

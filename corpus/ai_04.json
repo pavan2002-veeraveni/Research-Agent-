@@ -1,0 +1,15 @@
+{
+  "id": "ai_04",
+  "url": "https://www.sei.cmu.edu/research/ai-code-review-quality-2026",
+  "title": "CMU Software Engineering Institute: AI Coding Quality with Guardrails",
+  "published": "2026-02-22",
+  "robots_allowed": true,
+  "topic": "ai_coding",
+  "tags": [
+    "code-quality",
+    "guardrails",
+    "ai-coding",
+    "contradiction"
+  ],
+  "html": "<article><h1>Code Quality with Automated Guardrails</h1><p>Contrary to studies showing rising code churn in unmanaged teams, CMU SEI's study of mature DevSecOps organizations found that pairing AI coding assistants with automated static analysis, mutation testing, and repository-level style rules reduced post-release defect density by 14% with no increase in 14-day code churn.</p></article>"
+}

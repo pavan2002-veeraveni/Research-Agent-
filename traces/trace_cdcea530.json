@@ -1,0 +1,287 @@
+{
+  "run_id": "cdcea530-1e3f-4e01-a2b0-93b717052bc0",
+  "question": "give me the information about AI",
+  "mode": "corpus",
+  "resolution_rule": "authority_wins",
+  "metrics": {
+    "wall_time_ms": 3131,
+    "input_tokens": 5291,
+    "output_tokens": 1800,
+    "total_cost_usd": 0.001874
+  },
+  "coverage_before": {
+    "give me the information about AI quantitative empirical studies and primary data": {
+      "independent_sources": 2,
+      "origins": [
+        "acm.org",
+        "nist.gov"
+      ],
+      "covered": true
+    },
+    "give me the information about AI economic cost-benefit trade-offs and benchmarks": {
+      "independent_sources": 2,
+      "origins": [
+        "iea.org",
+        "nist.gov"
+      ],
+      "covered": true
+    },
+    "give me the information about AI operational and technical implementation constraints": {
+      "independent_sources": 2,
+      "origins": [
+        "nist.gov",
+        "stanford.edu"
+      ],
+      "covered": true
+    },
+    "give me the information about AI conflicting evidence criticisms and failure modes": {
+      "independent_sources": 2,
+      "origins": [
+        "nist.gov",
+        "stanford.edu"
+      ],
+      "covered": true
+    },
+    "give me the information about AI policy standards governance and recent 2025 2026 updates": {
+      "independent_sources": 2,
+      "origins": [
+        "berkeley.edu",
+        "cisa.gov"
+      ],
+      "covered": true
+    }
+  },
+  "coverage_after": {
+    "give me the information about AI quantitative empirical studies and primary data": {
+      "independent_sources": 2,
+      "origins": [
+        "acm.org",
+        "nist.gov"
+      ],
+      "covered": true
+    },
+    "give me the information about AI economic cost-benefit trade-offs and benchmarks": {
+      "independent_sources": 2,
+      "origins": [
+        "iea.org",
+        "nist.gov"
+      ],
+      "covered": true
+    },
+    "give me the information about AI operational and technical implementation constraints": {
+      "independent_sources": 2,
+      "origins": [
+        "nist.gov",
+        "stanford.edu"
+      ],
+      "covered": true
+    },
+    "give me the information about AI conflicting evidence criticisms and failure modes": {
+      "independent_sources": 2,
+      "origins": [
+        "nist.gov",
+        "stanford.edu"
+      ],
+      "covered": true
+    },
+    "give me the information about AI policy standards governance and recent 2025 2026 updates": {
+      "independent_sources": 2,
+      "origins": [
+        "berkeley.edu",
+        "cisa.gov"
+      ],
+      "covered": true
+    }
+  },
+  "verification": {
+    "passed": true,
+    "total_citations": 7,
+    "failure_count": 0
+  },
+  "steps": [
+    {
+      "step": 1,
+      "stage": "planning",
+      "action": "decompose_question",
+      "input": {
+        "question": "give me the information about AI",
+        "n": 5
+      },
+      "output": {
+        "queries": [
+          "give me the information about AI quantitative empirical studies and primary data",
+          "give me the information about AI economic cost-benefit trade-offs and benchmarks",
+          "give me the information about AI operational and technical implementation constraints",
+          "give me the information about AI conflicting evidence criticisms and failure modes",
+          "give me the information about AI policy standards governance and recent 2025 2026 updates"
+        ]
+      },
+      "latency_ms": 0
+    },
+    {
+      "step": 2,
+      "stage": "fetching",
+      "action": "initial_retrieval",
+      "input": {
+        "queries": 5
+      },
+      "output": {
+        "fetched_urls": 6,
+        "gaps_before": [],
+        "coverage_before": {
+          "give me the information about AI quantitative empirical studies and primary data": {
+            "independent_sources": 2,
+            "origins": [
+              "acm.org",
+              "nist.gov"
+            ],
+            "covered": true
+          },
+          "give me the information about AI economic cost-benefit trade-offs and benchmarks": {
+            "independent_sources": 2,
+            "origins": [
+              "iea.org",
+              "nist.gov"
+            ],
+            "covered": true
+          },
+          "give me the information about AI operational and technical implementation constraints": {
+            "independent_sources": 2,
+            "origins": [
+              "nist.gov",
+              "stanford.edu"
+            ],
+            "covered": true
+          },
+          "give me the information about AI conflicting evidence criticisms and failure modes": {
+            "independent_sources": 2,
+            "origins": [
+              "nist.gov",
+              "stanford.edu"
+            ],
+            "covered": true
+          },
+          "give me the information about AI policy standards governance and recent 2025 2026 updates": {
+            "independent_sources": 2,
+            "origins": [
+              "berkeley.edu",
+              "cisa.gov"
+            ],
+            "covered": true
+          }
+        }
+      },
+      "latency_ms": 2499
+    },
+    {
+      "step": 3,
+      "stage": "fetching",
+      "action": "gap_requery",
+      "input": {
+        "gaps_before": [],
+        "refinements": {}
+      },
+      "output": {
+        "gaps_after": [],
+        "coverage_after": {
+          "give me the information about AI quantitative empirical studies and primary data": {
+            "independent_sources": 2,
+            "origins": [
+              "acm.org",
+              "nist.gov"
+            ],
+            "covered": true
+          },
+          "give me the information about AI economic cost-benefit trade-offs and benchmarks": {
+            "independent_sources": 2,
+            "origins": [
+              "iea.org",
+              "nist.gov"
+            ],
+            "covered": true
+          },
+          "give me the information about AI operational and technical implementation constraints": {
+            "independent_sources": 2,
+            "origins": [
+              "nist.gov",
+              "stanford.edu"
+            ],
+            "covered": true
+          },
+          "give me the information about AI conflicting evidence criticisms and failure modes": {
+            "independent_sources": 2,
+            "origins": [
+              "nist.gov",
+              "stanford.edu"
+            ],
+            "covered": true
+          },
+          "give me the information about AI policy standards governance and recent 2025 2026 updates": {
+            "independent_sources": 2,
+            "origins": [
+              "berkeley.edu",
+              "cisa.gov"
+            ],
+            "covered": true
+          }
+        },
+        "total_spans": 6
+      },
+      "latency_ms": 110
+    },
+    {
+      "step": 4,
+      "stage": "triaging",
+      "action": "score_and_detect_conflicts",
+      "input": {
+        "total_sources": 6,
+        "claims": 9
+      },
+      "output": {
+        "retained_sources": 6,
+        "dropped_sources": 0,
+        "contradictions_found": 0
+      },
+      "latency_ms": 150
+    },
+    {
+      "step": 5,
+      "stage": "reviewing",
+      "action": "adversarial_review",
+      "input": {
+        "findings_checked": 5
+      },
+      "output": {
+        "survived": 5,
+        "total": 5
+      },
+      "latency_ms": 127
+    },
+    {
+      "step": 6,
+      "stage": "synthesizing",
+      "action": "generate_brief",
+      "input": {
+        "findings": 5,
+        "contradictions": 0
+      },
+      "output": {
+        "brief_chars": 3957
+      },
+      "latency_ms": 0
+    },
+    {
+      "step": 7,
+      "stage": "verifying",
+      "action": "verify_citations",
+      "input": {
+        "citations_checked": 7
+      },
+      "output": {
+        "passed": true,
+        "failures": 0
+      },
+      "latency_ms": 41
+    }
+  ]
+}

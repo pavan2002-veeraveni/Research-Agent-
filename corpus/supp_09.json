@@ -1,0 +1,13 @@
+{
+  "id": "supp_09",
+  "url": "https://www.ethz.ch/ivt/dynamic-tolling-simulation-2025",
+  "title": "ETH Zurich Dynamic Tolling Models",
+  "published": "2025-08-19",
+  "robots_allowed": true,
+  "topic": "congestion",
+  "tags": [
+    "congestion",
+    "supplemental"
+  ],
+  "html": "<article><h1>ETH Zurich Dynamic Tolling Models</h1><p>Time-of-day dynamic tolls reduce peak-hour delay 30% more effectively than flat daily charges while preserving off-peak commercial access.</p></article>"
+}

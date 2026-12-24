@@ -1,0 +1,16 @@
+{
+  "id": "cong_02",
+  "url": "https://tfl.gov.uk/reports/congestion-charge-impact-2025",
+  "title": "Transport for London Congestion Charge & ULEZ Revenue Report",
+  "published": "2025-11-12",
+  "robots_allowed": true,
+  "topic": "congestion",
+  "tags": [
+    "london",
+    "congestion",
+    "transit",
+    "revenue",
+    "emissions"
+  ],
+  "html": "<article><h1>London Congestion Charge Impact</h1><p>Net revenues from London's congestion charging scheme exceed 250 million GBP annually, with 100% legally ring-fenced for bus network expansion, zero-emission fleet procurement, and cycling infrastructure. Central London traffic volumes remain 21% lower than pre-charge baselines despite population growth.</p></article>"
+}

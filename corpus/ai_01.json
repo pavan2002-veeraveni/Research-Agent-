@@ -1,0 +1,15 @@
+{
+  "id": "ai_01",
+  "url": "https://www.nist.gov/itl/ssd/ai-code-security-study-2025",
+  "title": "NIST Empirical Evaluation of Security Vulnerabilities in AI-Assisted Code",
+  "published": "2025-11-14",
+  "robots_allowed": true,
+  "topic": "ai_coding",
+  "tags": [
+    "security",
+    "ai-coding",
+    "vulnerabilities",
+    "enterprise"
+  ],
+  "html": "<article><h1>NIST AI-Assisted Code Security Evaluation</h1><p>Controlled enterprise code-audit benchmarks by NIST found that unreviewed AI-generated code snippets introduced CWE-classified security vulnerabilities (such as SQL injection and insecure deserialization) in 29% of security-sensitive tasks, dropping to 6% when paired with automated SAST gates and mandatory security-focused peer review.</p></article>"
+}

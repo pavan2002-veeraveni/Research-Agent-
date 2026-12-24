@@ -1,0 +1,15 @@
+{
+  "id": "bat_11",
+  "url": "https://www.ferc.gov/reports/interconnection-storage-queues-2026",
+  "title": "FERC Grid Interconnection Queue Analysis for Battery Storage",
+  "published": "2026-03-04",
+  "robots_allowed": true,
+  "topic": "batteries",
+  "tags": [
+    "grid-integration",
+    "interconnection",
+    "queue",
+    "utility"
+  ],
+  "html": "<article><h1>FERC Interconnection Queue Analysis</h1><p>Standalone battery storage accounts for 38% of active gigawatts in U.S. interconnection queues in 2026. Median interconnection wait times remain 44 months, making substation transformer availability a larger deployment bottleneck than cell chemistry selection.</p></article>"
+}

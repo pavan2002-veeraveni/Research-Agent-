@@ -1,0 +1,15 @@
+{
+  "id": "ai_06",
+  "url": "https://www.ieee.org/software/enterprise-roi-ai-dev-2025",
+  "title": "IEEE Software: Total Cost of Ownership and Review Bottlenecks",
+  "published": "2025-12-09",
+  "robots_allowed": true,
+  "topic": "ai_coding",
+  "tags": [
+    "productivity",
+    "review-bottleneck",
+    "roi",
+    "ai-coding"
+  ],
+  "html": "<article><h1>Code Review Bottlenecks in AI-Accelerated Teams</h1><p>While code authoring speed rises 20% to 35%, senior engineer pull-request review time increases by 19% because AI-generated PRs are on average 42% larger. Net feature lead time improves most when teams enforce smaller PR sizes and automated test coverage floors.</p></article>"
+}

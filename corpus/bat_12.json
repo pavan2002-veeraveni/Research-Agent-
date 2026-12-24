@@ -1,0 +1,15 @@
+{
+  "id": "bat_12",
+  "url": "https://www.berkeley.edu/labs/storage-recycling-policy-2025",
+  "title": "UC Berkeley Policy Brief: EU Battery Passport and Stationary Recycling",
+  "published": "2025-12-01",
+  "robots_allowed": true,
+  "topic": "batteries",
+  "tags": [
+    "recycling",
+    "policy",
+    "economics",
+    "passport"
+  ],
+  "html": "<article><h1>Battery Passport and Recycling Policy</h1><p>Mandatory digital battery passports and recycled-content floors (12% recycled lithium by 2031 in the EU) create guaranteed off-take demand for stationary LFP recyclers, stabilizing secondary material pricing even when virgin lithium carbonate prices dip below 12,000 USD per metric ton.</p></article>"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "supp_14",
+  "url": "https://www.berkeley.edu/eecs/ai-refactoring-bench-2025",
+  "title": "UC Berkeley Large-Scale Code Refactoring",
+  "published": "2025-11-04",
+  "robots_allowed": true,
+  "topic": "ai_coding",
+  "tags": [
+    "ai_coding",
+    "supplemental"
+  ],
+  "html": "<article><h1>UC Berkeley Large-Scale Code Refactoring</h1><p>Multi-file coding agents reduced framework migration effort by 44% when backed by deterministic compiler and integration-test feedback loops.</p></article>"
+}

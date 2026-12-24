@@ -1,0 +1,13 @@
+{
+  "id": "supp_15",
+  "url": "https://www.linuxfoundation.org/research/open-source-ai-code-2025",
+  "title": "Linux Foundation AI Code Licensing Report",
+  "published": "2025-10-22",
+  "robots_allowed": true,
+  "topic": "ai_coding",
+  "tags": [
+    "ai_coding",
+    "supplemental"
+  ],
+  "html": "<article><h1>Linux Foundation AI Code Licensing Report</h1><p>Enterprise legal teams increasingly mandate provenance scanning and indemnity-backed enterprise tiers to mitigate GPL/copyleft snippet contamination.</p></article>"
+}

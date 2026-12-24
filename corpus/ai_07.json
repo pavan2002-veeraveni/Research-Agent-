@@ -1,0 +1,14 @@
+{
+  "id": "ai_07",
+  "url": "https://www.mit.edu/sloan/ai-engineering-onboarding-2025",
+  "title": "MIT Sloan: Developer Onboarding Velocity with Context-Aware Coding Agents",
+  "published": "2025-08-21",
+  "robots_allowed": true,
+  "topic": "ai_coding",
+  "tags": [
+    "productivity",
+    "onboarding",
+    "ai-coding"
+  ],
+  "html": "<article><h1>Onboarding Velocity with Coding Agents</h1><p>New hires using repository-indexed coding assistants achieved their first production merge 38% faster and reduced routine codebase-navigation interruptions to senior teammates by 31%.</p></article>"
+}

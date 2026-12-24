@@ -1,0 +1,20 @@
+[
+  {
+    "a": "ba186f1bce#0",
+    "b": "0f887a2f21#0",
+    "claim_a_text": "Cycle Life and Thermal Stability of Sodium-Ion Grid Packs Independent laboratory cycling tests at MIT show commercial Prussian-white and polyanionic sodium-ion utility cells achieving 4,200 full equivalent cycles at 80% state-of-health retention, compared to 6,000 cycles for modern grid-grade LFP cells.",
+    "claim_b_text": "Accelerated Field Degradation in First-Gen Sodium-Ion Packs Contrary to optimistic lab claims of 4,200+ cycles, field telemetry from three pilot substations studied by Stanford researchers found first-generation layered-oxide sodium-ion packs degraded to 80% capacity after only 2,100 full equivalent cycles under high-rate frequency regulation.",
+    "issue": "Sodium-ion utility cycle life (4,200+ lab cycles vs. 2,100 field cycles)",
+    "resolution_rule": "report_both",
+    "resolution_summary": "Resolution rule (report_both): Genuine empirical disagreement caused by differing methodology or scope; both `ba186f1bce#0` and `0f887a2f21#0` are surfaced explicitly without averaging."
+  },
+  {
+    "a": "faaf580e11#0",
+    "b": "54184dcb9e#0",
+    "claim_a_text": "Stationary Battery Recycling Economics NREL technoeconomic modeling demonstrates that hydrometallurgical recycling of LFP batteries recovers 91% of lithium and 96% of iron-phosphate precursor material, yet operates at a net processing deficit of 18 USD per kWh without tipping fees because LFP contains no high-value cobalt or nickel.",
+    "claim_b_text": "Direct Recycling Profitability for Stationary LFP Unlike conventional hydrometallurgical shredding that operates at a net loss, pilot direct-recycling facilities audited by the EPA achieved a positive net operating margin of 12 USD per kWh on end-of-life stationary LFP modules by relithiating intact cathode crystal structures without acid leaching.",
+    "issue": "Stationary LFP recycling economics (net deficit of 18 USD/kWh via hydrometallurgy vs. +12 USD/kWh margin via direct recycling)",
+    "resolution_rule": "report_both",
+    "resolution_summary": "Resolution rule (report_both): Genuine empirical disagreement caused by differing methodology or scope; both `faaf580e11#0` and `54184dcb9e#0` are surfaced explicitly without averaging."
+  }
+]

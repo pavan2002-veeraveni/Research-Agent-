@@ -1,0 +1,13 @@
+{
+  "id": "supp_18",
+  "url": "https://www.iso.org/standards/ai-software-lifecycle-2025",
+  "title": "ISO AI-Assisted Software Lifecycle Guidance",
+  "published": "2025-11-29",
+  "robots_allowed": true,
+  "topic": "ai_coding",
+  "tags": [
+    "ai_coding",
+    "supplemental"
+  ],
+  "html": "<article><h1>ISO AI-Assisted Software Lifecycle Guidance</h1><p>Traceability of AI-assisted commits and automated regression benchmarks are recommended baseline controls for regulated financial and healthcare software.</p></article>"
+}

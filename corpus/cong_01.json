@@ -1,0 +1,16 @@
+{
+  "id": "cong_01",
+  "url": "https://www.dot.gov/research/congestion-pricing-international-2025",
+  "title": "U.S. DOT Synthesis of Urban Congestion Pricing Outcomes",
+  "published": "2025-10-20",
+  "robots_allowed": true,
+  "topic": "congestion",
+  "tags": [
+    "congestion",
+    "emissions",
+    "traffic",
+    "transit",
+    "revenue"
+  ],
+  "html": "<article><h1>International Congestion Pricing Outcomes</h1><p>Longitudinal reviews of Stockholm, London, and Singapore show cordon-based congestion pricing reduces central-zone vehicle traffic by 18% to 25% and cuts NOx and PM2.5 tailpipe emissions by 12% to 17% within the first two years of operation.</p><p>Dedicated transit reinvestment increases bus average speeds by 14% to 22% inside tolled corridors.</p></article>"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "bat_07",
+  "url": "https://www.irena.org/publications/2025/grid-integration-storage",
+  "title": "IRENA Grid-Integration and Inverter-Forming Storage Brief",
+  "published": "2025-08-29",
+  "robots_allowed": true,
+  "topic": "batteries",
+  "tags": [
+    "grid-integration",
+    "inverter",
+    "stability",
+    "lfp",
+    "sodium-ion"
+  ],
+  "html": "<article><h1>Grid-Forming Battery Storage</h1><p>Utility-scale battery systems equipped with grid-forming inverters provide synthetic inertia within 20 milliseconds of frequency disturbances. Because sodium-ion packs have lower volumetric energy density (140 Wh/kg vs 185 Wh/kg for LFP), sodium-ion substations require roughly 28% more land footprint per MWh installed.</p><p>Safety testing shows sodium-ion cells can be transported and stored at 0 volts without copper dissolution, eliminating thermal runaway risks during shipping and decommissioning.</p></article>"
+}

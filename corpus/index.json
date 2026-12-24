@@ -1,0 +1,777 @@
+[
+  {
+    "id": "bat_01",
+    "url": "https://www.energy.gov/eere/grid-storage/lfp-sodium-lca-2025",
+    "title": "U.S. DOE Lifecycle Assessment of Grid-Scale LFP and Sodium-Ion Storage",
+    "published": "2025-09-14",
+    "robots_allowed": true,
+    "topic": "batteries",
+    "tags": [
+      "lifecycle",
+      "emissions",
+      "lfp",
+      "sodium-ion",
+      "carbon"
+    ]
+  },
+  {
+    "id": "bat_02",
+    "url": "https://energy.mit.edu/research/sodium-ion-cycle-life-2026",
+    "title": "MIT Energy Initiative: Cycle Life & Thermal Performance of Utility Sodium-Ion Cells",
+    "published": "2026-02-18",
+    "robots_allowed": true,
+    "topic": "batteries",
+    "tags": [
+      "cycle-life",
+      "thermal",
+      "sodium-ion",
+      "grid",
+      "efficiency"
+    ]
+  },
+  {
+    "id": "bat_03",
+    "url": "https://www.iea.org/reports/grid-battery-storage-economics-2025",
+    "title": "IEA Grid-Scale Battery Storage Supply Chain and Cost Report",
+    "published": "2025-11-05",
+    "robots_allowed": true,
+    "topic": "batteries",
+    "tags": [
+      "cost",
+      "economics",
+      "grid",
+      "sodium-ion",
+      "lfp",
+      "supply-chain"
+    ]
+  },
+  {
+    "id": "bat_04",
+    "url": "https://www.nrel.gov/docs/fy26/battery-recycling-recovery-rates",
+    "title": "NREL Hydrometallurgical Recycling Economics for Stationary Batteries",
+    "published": "2026-01-22",
+    "robots_allowed": true,
+    "topic": "batteries",
+    "tags": [
+      "recycling",
+      "economics",
+      "recovery",
+      "lfp",
+      "sodium-ion"
+    ]
+  },
+  {
+    "id": "bat_05",
+    "url": "https://www.stanford.edu/precourt/storage/sodium-cycle-contradiction-2025",
+    "title": "Stanford Precourt Institute: Accelerated Degradation in Layered-Oxide Sodium-Ion Packs",
+    "published": "2025-07-10",
+    "robots_allowed": true,
+    "topic": "batteries",
+    "tags": [
+      "cycle-life",
+      "degradation",
+      "sodium-ion",
+      "contradiction"
+    ]
+  },
+  {
+    "id": "bat_06",
+    "url": "https://www.epa.gov/hw/battery-recycling-profitability-2025",
+    "title": "EPA Assessment of Direct Recycling Profitability for LFP Storage",
+    "published": "2025-10-11",
+    "robots_allowed": true,
+    "topic": "batteries",
+    "tags": [
+      "recycling",
+      "economics",
+      "lfp",
+      "contradiction"
+    ]
+  },
+  {
+    "id": "bat_07",
+    "url": "https://www.irena.org/publications/2025/grid-integration-storage",
+    "title": "IRENA Grid-Integration and Inverter-Forming Storage Brief",
+    "published": "2025-08-29",
+    "robots_allowed": true,
+    "topic": "batteries",
+    "tags": [
+      "grid-integration",
+      "inverter",
+      "stability",
+      "lfp",
+      "sodium-ion"
+    ]
+  },
+  {
+    "id": "bat_08",
+    "url": "https://batteryhypeblog.com/sodium-kills-lithium-2019",
+    "title": "Why Sodium Batteries Will Replace Everything Overnight",
+    "published": "2019-03-12",
+    "robots_allowed": true,
+    "topic": "batteries",
+    "tags": [
+      "sodium-ion",
+      "hype",
+      "low-quality"
+    ]
+  },
+  {
+    "id": "bat_09",
+    "url": "https://paywalled-energy-insider.com/private/battery-forecast-2026",
+    "title": "Restricted Forecast Report",
+    "published": "2026-03-01",
+    "robots_allowed": false,
+    "topic": "batteries",
+    "tags": [
+      "grid",
+      "economics",
+      "robots-denied"
+    ]
+  },
+  {
+    "id": "bat_10",
+    "url": "https://www.nature.org/climate/clean-grid-lca-2025",
+    "title": "Lifecycle Carbon Footprints of Stationary Energy Storage",
+    "published": "2025-06-19",
+    "robots_allowed": true,
+    "topic": "batteries",
+    "tags": [
+      "lifecycle",
+      "emissions",
+      "carbon",
+      "sodium-ion",
+      "lfp"
+    ]
+  },
+  {
+    "id": "bat_11",
+    "url": "https://www.ferc.gov/reports/interconnection-storage-queues-2026",
+    "title": "FERC Grid Interconnection Queue Analysis for Battery Storage",
+    "published": "2026-03-04",
+    "robots_allowed": true,
+    "topic": "batteries",
+    "tags": [
+      "grid-integration",
+      "interconnection",
+      "queue",
+      "utility"
+    ]
+  },
+  {
+    "id": "bat_12",
+    "url": "https://www.berkeley.edu/labs/storage-recycling-policy-2025",
+    "title": "UC Berkeley Policy Brief: EU Battery Passport and Stationary Recycling",
+    "published": "2025-12-01",
+    "robots_allowed": true,
+    "topic": "batteries",
+    "tags": [
+      "recycling",
+      "policy",
+      "economics",
+      "passport"
+    ]
+  },
+  {
+    "id": "bat_13",
+    "url": "https://www.sandia.gov/ess/safety-thermal-runaway-2025",
+    "title": "Sandia National Labs: Thermal Runaway Comparison of LFP and Na-Ion",
+    "published": "2025-05-20",
+    "robots_allowed": true,
+    "topic": "batteries",
+    "tags": [
+      "safety",
+      "thermal",
+      "grid-integration",
+      "sodium-ion",
+      "lfp"
+    ]
+  },
+  {
+    "id": "bat_14",
+    "url": "https://cheapcryptoandtech.biz/battery-tips-2018",
+    "title": "Top 5 Random Battery Rumors",
+    "published": "2018-04-01",
+    "robots_allowed": true,
+    "topic": "batteries",
+    "tags": [
+      "low-quality",
+      "spam"
+    ]
+  },
+  {
+    "id": "bat_15",
+    "url": "https://www.epri.com/research/bess-round-trip-efficiency-2025",
+    "title": "EPRI Field Telemetry on Utility BESS Round-Trip Efficiency",
+    "published": "2025-11-18",
+    "robots_allowed": true,
+    "topic": "batteries",
+    "tags": [
+      "efficiency",
+      "grid-integration",
+      "lfp",
+      "sodium-ion"
+    ]
+  },
+  {
+    "id": "bat_16",
+    "url": "https://www.oxford.edu/energy/critical-minerals-sodium-2026",
+    "title": "Oxford Institute for Energy Studies: Critical Mineral Independence of Na-Ion",
+    "published": "2026-01-09",
+    "robots_allowed": true,
+    "topic": "batteries",
+    "tags": [
+      "supply-chain",
+      "minerals",
+      "sodium-ion",
+      "lifecycle"
+    ]
+  },
+  {
+    "id": "bat_17",
+    "url": "https://www.ieee.org/standards/grid-storage-dispatch-2025",
+    "title": "IEEE Power & Energy Society: Multi-Duration Storage Dispatch",
+    "published": "2025-09-30",
+    "robots_allowed": true,
+    "topic": "batteries",
+    "tags": [
+      "grid-integration",
+      "dispatch",
+      "hybrid"
+    ]
+  },
+  {
+    "id": "bat_18",
+    "url": "https://www.anl.gov/es/greet-battery-model-2026",
+    "title": "Argonne National Laboratory GREET Model Update for Sodium-Ion",
+    "published": "2026-02-02",
+    "robots_allowed": true,
+    "topic": "batteries",
+    "tags": [
+      "lifecycle",
+      "emissions",
+      "greet",
+      "recycling"
+    ]
+  },
+  {
+    "id": "cong_01",
+    "url": "https://www.dot.gov/research/congestion-pricing-international-2025",
+    "title": "U.S. DOT Synthesis of Urban Congestion Pricing Outcomes",
+    "published": "2025-10-20",
+    "robots_allowed": true,
+    "topic": "congestion",
+    "tags": [
+      "congestion",
+      "emissions",
+      "traffic",
+      "transit",
+      "revenue"
+    ]
+  },
+  {
+    "id": "cong_02",
+    "url": "https://tfl.gov.uk/reports/congestion-charge-impact-2025",
+    "title": "Transport for London Congestion Charge & ULEZ Revenue Report",
+    "published": "2025-11-12",
+    "robots_allowed": true,
+    "topic": "congestion",
+    "tags": [
+      "london",
+      "congestion",
+      "transit",
+      "revenue",
+      "emissions"
+    ]
+  },
+  {
+    "id": "cong_03",
+    "url": "https://www.columbia.edu/urban/nyc-congestion-pricing-2026",
+    "title": "Columbia University Evaluation of Manhattan Central Business District Tolling",
+    "published": "2026-02-10",
+    "robots_allowed": true,
+    "topic": "congestion",
+    "tags": [
+      "nyc",
+      "congestion",
+      "traffic",
+      "transit",
+      "emissions"
+    ]
+  },
+  {
+    "id": "cong_04",
+    "url": "https://www.kth.se/transport/stockholm-congestion-longterm-2025",
+    "title": "KTH Royal Institute: 18-Year Assessment of Stockholm Congestion Tax",
+    "published": "2025-07-04",
+    "robots_allowed": true,
+    "topic": "congestion",
+    "tags": [
+      "stockholm",
+      "congestion",
+      "emissions",
+      "public-support"
+    ]
+  },
+  {
+    "id": "cong_05",
+    "url": "https://www.brookings.edu/articles/congestion-pricing-equity-2025",
+    "title": "Brookings Institution: Distributional Equity and Small Business Impacts of Road Pricing",
+    "published": "2025-09-08",
+    "robots_allowed": true,
+    "topic": "congestion",
+    "tags": [
+      "equity",
+      "congestion",
+      "retail",
+      "small-business",
+      "contradiction"
+    ]
+  },
+  {
+    "id": "cong_06",
+    "url": "https://www.urbancommerce-forum.org/reports/cordon-tolls-retail-2025",
+    "title": "Urban Commerce Forum: Outer-Zone Retail and Freight Surcharge Study",
+    "published": "2025-12-15",
+    "robots_allowed": true,
+    "topic": "congestion",
+    "tags": [
+      "retail",
+      "freight",
+      "congestion",
+      "contradiction"
+    ]
+  },
+  {
+    "id": "cong_07",
+    "url": "https://www.oecd.org/transport/road-pricing-emissions-2025",
+    "title": "OECD International Transport Forum: Emissions Spillover Analysis",
+    "published": "2025-08-14",
+    "robots_allowed": true,
+    "topic": "congestion",
+    "tags": [
+      "emissions",
+      "spillover",
+      "congestion",
+      "policy"
+    ]
+  },
+  {
+    "id": "cong_08",
+    "url": "https://www.lta.gov.sg/erp2-performance-2025",
+    "title": "Singapore LTA: Satellite-Based ERP 2.0 Dynamic Pricing Performance",
+    "published": "2025-10-03",
+    "robots_allowed": true,
+    "topic": "congestion",
+    "tags": [
+      "singapore",
+      "dynamic-pricing",
+      "congestion",
+      "transit"
+    ]
+  },
+  {
+    "id": "cong_09",
+    "url": "https://drivers-rant-daily.com/tolls-ruin-cities-2019",
+    "title": "Tolls Are a Total Scam",
+    "published": "2019-05-11",
+    "robots_allowed": true,
+    "topic": "congestion",
+    "tags": [
+      "low-quality",
+      "congestion"
+    ]
+  },
+  {
+    "id": "cong_10",
+    "url": "https://private-toll-data.com/restricted/metrics",
+    "title": "Private Toll Metrics",
+    "published": "2026-01-01",
+    "robots_allowed": false,
+    "topic": "congestion",
+    "tags": [
+      "robots-denied",
+      "congestion"
+    ]
+  },
+  {
+    "id": "cong_11",
+    "url": "https://www.epa.gov/air/urban-traffic-pm25-tolling-2026",
+    "title": "EPA Air Quality Modeling for Urban Pricing Zones",
+    "published": "2026-01-19",
+    "robots_allowed": true,
+    "topic": "congestion",
+    "tags": [
+      "emissions",
+      "air-quality",
+      "health",
+      "congestion"
+    ]
+  },
+  {
+    "id": "cong_12",
+    "url": "https://www.mit.edu/transit/congestion-bond-financing-2025",
+    "title": "MIT Transit Lab: Municipal Bond Leverage from Congestion Revenues",
+    "published": "2025-11-28",
+    "robots_allowed": true,
+    "topic": "congestion",
+    "tags": [
+      "transit",
+      "funding",
+      "bonds",
+      "congestion"
+    ]
+  },
+  {
+    "id": "ai_01",
+    "url": "https://www.nist.gov/itl/ssd/ai-code-security-study-2025",
+    "title": "NIST Empirical Evaluation of Security Vulnerabilities in AI-Assisted Code",
+    "published": "2025-11-14",
+    "robots_allowed": true,
+    "topic": "ai_coding",
+    "tags": [
+      "security",
+      "ai-coding",
+      "vulnerabilities",
+      "enterprise"
+    ]
+  },
+  {
+    "id": "ai_02",
+    "url": "https://cs.stanford.edu/research/enterprise-ai-productivity-2026",
+    "title": "Stanford CS: Randomized Field Study of AI Coding Assistants Across 4,800 Developers",
+    "published": "2026-01-28",
+    "robots_allowed": true,
+    "topic": "ai_coding",
+    "tags": [
+      "productivity",
+      "ai-coding",
+      "enterprise",
+      "pull-requests"
+    ]
+  },
+  {
+    "id": "ai_03",
+    "url": "https://www.acm.org/publications/code-churn-ai-assistants-2025",
+    "title": "ACM Empirical Software Engineering: Code Churn and Maintainability Under AI Assistance",
+    "published": "2025-10-05",
+    "robots_allowed": true,
+    "topic": "ai_coding",
+    "tags": [
+      "code-quality",
+      "churn",
+      "maintainability",
+      "ai-coding",
+      "contradiction"
+    ]
+  },
+  {
+    "id": "ai_04",
+    "url": "https://www.sei.cmu.edu/research/ai-code-review-quality-2026",
+    "title": "CMU Software Engineering Institute: AI Coding Quality with Guardrails",
+    "published": "2026-02-22",
+    "robots_allowed": true,
+    "topic": "ai_coding",
+    "tags": [
+      "code-quality",
+      "guardrails",
+      "ai-coding",
+      "contradiction"
+    ]
+  },
+  {
+    "id": "ai_05",
+    "url": "https://www.owasp.org/projects/llm-code-supply-chain-2025",
+    "title": "OWASP Guidance on AI-Generated Package Hallucinations and Licensing",
+    "published": "2025-09-17",
+    "robots_allowed": true,
+    "topic": "ai_coding",
+    "tags": [
+      "security",
+      "slopsquatting",
+      "licensing",
+      "ai-coding"
+    ]
+  },
+  {
+    "id": "ai_06",
+    "url": "https://www.ieee.org/software/enterprise-roi-ai-dev-2025",
+    "title": "IEEE Software: Total Cost of Ownership and Review Bottlenecks",
+    "published": "2025-12-09",
+    "robots_allowed": true,
+    "topic": "ai_coding",
+    "tags": [
+      "productivity",
+      "review-bottleneck",
+      "roi",
+      "ai-coding"
+    ]
+  },
+  {
+    "id": "ai_07",
+    "url": "https://www.mit.edu/sloan/ai-engineering-onboarding-2025",
+    "title": "MIT Sloan: Developer Onboarding Velocity with Context-Aware Coding Agents",
+    "published": "2025-08-21",
+    "robots_allowed": true,
+    "topic": "ai_coding",
+    "tags": [
+      "productivity",
+      "onboarding",
+      "ai-coding"
+    ]
+  },
+  {
+    "id": "ai_08",
+    "url": "https://www.cisa.gov/guidance/secure-ai-coding-2026",
+    "title": "CISA Secure Software Development Guidance for AI Code Generation",
+    "published": "2026-01-12",
+    "robots_allowed": true,
+    "topic": "ai_coding",
+    "tags": [
+      "security",
+      "governance",
+      "ai-coding",
+      "enterprise"
+    ]
+  },
+  {
+    "id": "ai_09",
+    "url": "https://10xdev-hype.io/ai-replaces-all-coders-2020",
+    "title": "No More Programmers Needed",
+    "published": "2020-02-02",
+    "robots_allowed": true,
+    "topic": "ai_coding",
+    "tags": [
+      "low-quality",
+      "ai-coding"
+    ]
+  },
+  {
+    "id": "ai_10",
+    "url": "https://internal-bench-closed.com/secret/ai-metrics",
+    "title": "Closed Benchmark",
+    "published": "2026-02-01",
+    "robots_allowed": false,
+    "topic": "ai_coding",
+    "tags": [
+      "robots-denied",
+      "ai-coding"
+    ]
+  },
+  {
+    "id": "supp_01",
+    "url": "https://www.ornl.gov/storage/cathode-synthesis-2025",
+    "title": "ORNL Sodium-Ion Cathode Synthesis",
+    "published": "2025-04-12",
+    "robots_allowed": true,
+    "topic": "batteries",
+    "tags": [
+      "batteries",
+      "supplemental"
+    ]
+  },
+  {
+    "id": "supp_02",
+    "url": "https://www.pnnl.gov/grid/bess-degradation-2025",
+    "title": "PNNL Grid Storage Degradation Benchmarks",
+    "published": "2025-07-23",
+    "robots_allowed": true,
+    "topic": "batteries",
+    "tags": [
+      "batteries",
+      "supplemental"
+    ]
+  },
+  {
+    "id": "supp_03",
+    "url": "https://www.fraunhofer.org/ise/battery-lca-europe-2025",
+    "title": "Fraunhofer ISE European Battery LCA",
+    "published": "2025-08-05",
+    "robots_allowed": true,
+    "topic": "batteries",
+    "tags": [
+      "batteries",
+      "supplemental"
+    ]
+  },
+  {
+    "id": "supp_04",
+    "url": "https://www.ethz.ch/energy/recycling-logistics-2025",
+    "title": "ETH Zurich Battery Recycling Logistics",
+    "published": "2025-09-11",
+    "robots_allowed": true,
+    "topic": "batteries",
+    "tags": [
+      "batteries",
+      "supplemental"
+    ]
+  },
+  {
+    "id": "supp_05",
+    "url": "https://www.cam.ac.uk/materials/hard-carbon-anodes-2026",
+    "title": "University of Cambridge Hard Carbon Anodes",
+    "published": "2026-01-15",
+    "robots_allowed": true,
+    "topic": "batteries",
+    "tags": [
+      "batteries",
+      "supplemental"
+    ]
+  },
+  {
+    "id": "supp_06",
+    "url": "https://www.bnef.org/insights/stationary-storage-2025",
+    "title": "Grid Storage Market Outlook",
+    "published": "2025-10-30",
+    "robots_allowed": true,
+    "topic": "batteries",
+    "tags": [
+      "batteries",
+      "supplemental"
+    ]
+  },
+  {
+    "id": "supp_07",
+    "url": "https://www.trb.org/reports/cordon-pricing-transit-2025",
+    "title": "TRB Cordon Pricing Transit Ridership",
+    "published": "2025-06-18",
+    "robots_allowed": true,
+    "topic": "congestion",
+    "tags": [
+      "congestion",
+      "supplemental"
+    ]
+  },
+  {
+    "id": "supp_08",
+    "url": "https://www.ucl.ac.uk/transport/london-ulez-health-2025",
+    "title": "UCL London Charging Health Outcomes",
+    "published": "2025-09-25",
+    "robots_allowed": true,
+    "topic": "congestion",
+    "tags": [
+      "congestion",
+      "supplemental"
+    ]
+  },
+  {
+    "id": "supp_09",
+    "url": "https://www.ethz.ch/ivt/dynamic-tolling-simulation-2025",
+    "title": "ETH Zurich Dynamic Tolling Models",
+    "published": "2025-08-19",
+    "robots_allowed": true,
+    "topic": "congestion",
+    "tags": [
+      "congestion",
+      "supplemental"
+    ]
+  },
+  {
+    "id": "supp_10",
+    "url": "https://www.c40.org/research/clean-air-pricing-2025",
+    "title": "C40 Cities Clean Air Pricing Review",
+    "published": "2025-10-14",
+    "robots_allowed": true,
+    "topic": "congestion",
+    "tags": [
+      "congestion",
+      "supplemental"
+    ]
+  },
+  {
+    "id": "supp_11",
+    "url": "https://www.nyu.edu/wagner/rudin-congestion-freight-2026",
+    "title": "NYU Rudin Center Off-Hour Freight",
+    "published": "2026-01-29",
+    "robots_allowed": true,
+    "topic": "congestion",
+    "tags": [
+      "congestion",
+      "supplemental"
+    ]
+  },
+  {
+    "id": "supp_12",
+    "url": "https://www.worldbank.org/transport/urban-pricing-toolkit-2025",
+    "title": "World Bank Urban Road Pricing Toolkit",
+    "published": "2025-07-17",
+    "robots_allowed": true,
+    "topic": "congestion",
+    "tags": [
+      "congestion",
+      "supplemental"
+    ]
+  },
+  {
+    "id": "supp_13",
+    "url": "https://www.oxford.edu/cs/llm-unit-testing-2025",
+    "title": "Oxford CS Automated Test Generation Study",
+    "published": "2025-09-03",
+    "robots_allowed": true,
+    "topic": "ai_coding",
+    "tags": [
+      "ai_coding",
+      "supplemental"
+    ]
+  },
+  {
+    "id": "supp_14",
+    "url": "https://www.berkeley.edu/eecs/ai-refactoring-bench-2025",
+    "title": "UC Berkeley Large-Scale Code Refactoring",
+    "published": "2025-11-04",
+    "robots_allowed": true,
+    "topic": "ai_coding",
+    "tags": [
+      "ai_coding",
+      "supplemental"
+    ]
+  },
+  {
+    "id": "supp_15",
+    "url": "https://www.linuxfoundation.org/research/open-source-ai-code-2025",
+    "title": "Linux Foundation AI Code Licensing Report",
+    "published": "2025-10-22",
+    "robots_allowed": true,
+    "topic": "ai_coding",
+    "tags": [
+      "ai_coding",
+      "supplemental"
+    ]
+  },
+  {
+    "id": "supp_16",
+    "url": "https://www.cncf.io/reports/devsecops-ai-gates-2025",
+    "title": "CNCF DevSecOps AI Quality Gates",
+    "published": "2025-12-03",
+    "robots_allowed": true,
+    "topic": "ai_coding",
+    "tags": [
+      "ai_coding",
+      "supplemental"
+    ]
+  },
+  {
+    "id": "supp_17",
+    "url": "https://www.gatech.edu/cc/developer-cognitive-load-2026",
+    "title": "Georgia Tech Developer Cognitive Load",
+    "published": "2026-02-05",
+    "robots_allowed": true,
+    "topic": "ai_coding",
+    "tags": [
+      "ai_coding",
+      "supplemental"
+    ]
+  },
+  {
+    "id": "supp_18",
+    "url": "https://www.iso.org/standards/ai-software-lifecycle-2025",
+    "title": "ISO AI-Assisted Software Lifecycle Guidance",
+    "published": "2025-11-29",
+    "robots_allowed": true,
+    "topic": "ai_coding",
+    "tags": [
+      "ai_coding",
+      "supplemental"
+    ]
+  }
+]

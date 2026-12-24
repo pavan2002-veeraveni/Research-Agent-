@@ -1,0 +1,13 @@
+{
+  "id": "supp_16",
+  "url": "https://www.cncf.io/reports/devsecops-ai-gates-2025",
+  "title": "CNCF DevSecOps AI Quality Gates",
+  "published": "2025-12-03",
+  "robots_allowed": true,
+  "topic": "ai_coding",
+  "tags": [
+    "ai_coding",
+    "supplemental"
+  ],
+  "html": "<article><h1>CNCF DevSecOps AI Quality Gates</h1><p>Cloud-native organizations running automated Semgrep and dependency checks in CI catch 84% of AI-introduced security anti-patterns before merge.</p></article>"
+}

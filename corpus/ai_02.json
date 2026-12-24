@@ -1,0 +1,15 @@
+{
+  "id": "ai_02",
+  "url": "https://cs.stanford.edu/research/enterprise-ai-productivity-2026",
+  "title": "Stanford CS: Randomized Field Study of AI Coding Assistants Across 4,800 Developers",
+  "published": "2026-01-28",
+  "robots_allowed": true,
+  "topic": "ai_coding",
+  "tags": [
+    "productivity",
+    "ai-coding",
+    "enterprise",
+    "pull-requests"
+  ],
+  "html": "<article><h1>Enterprise AI Developer Productivity Field Study</h1><p>A 9-month randomized controlled trial across three Fortune 500 engineering organizations (4,800 developers) measured a 21.4% increase in weekly merged pull requests for tasks involving boilerplate, unit tests, and API integrations. Junior developers gained 27% speed improvements while senior architects gained 11%.</p></article>"
+}

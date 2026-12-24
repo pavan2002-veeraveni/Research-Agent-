@@ -1,0 +1,13 @@
+{
+  "id": "supp_04",
+  "url": "https://www.ethz.ch/energy/recycling-logistics-2025",
+  "title": "ETH Zurich Battery Recycling Logistics",
+  "published": "2025-09-11",
+  "robots_allowed": true,
+  "topic": "batteries",
+  "tags": [
+    "batteries",
+    "supplemental"
+  ],
+  "html": "<article><h1>ETH Zurich Battery Recycling Logistics</h1><p>Reverse-logistics transport accounts for up to 28% of total stationary battery recycling cost due to hazardous-goods regulations; zero-volt sodium-ion shipping lowers transport costs by 40%.</p></article>"
+}

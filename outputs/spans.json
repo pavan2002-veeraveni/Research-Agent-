@@ -1,0 +1,130 @@
+{
+  "cd83338d9c#0": {
+    "span_id": "cd83338d9c#0",
+    "url": "https://www.energy.gov/eere/grid-storage/lfp-sodium-lca-2025",
+    "chunk_index": 0,
+    "char_start": 0,
+    "char_end": 630,
+    "text": "Cradle-to-gate manufacturing emissions for utility-scale lithium iron phosphate (LFP) battery packs average 72 kg CO2e per kWh of storage capacity, whereas commercial layered-oxide sodium-ion packs average 58 kg CO2e per kWh due to eliminating lithium carbonate refining and copper anode current collectors. Over a 15-year grid-shifting lifecycle, both chemistries reduce net grid emissions by more than 65% when paired with solar generation.\nMaterial extraction water consumption for sodium-ion cathodes is 41% lower than for brine-derived lithium carbonate, substantially lowering regional watershed stress in arid mining zones."
+  },
+  "4f83b43d94#0": {
+    "span_id": "4f83b43d94#0",
+    "url": "https://www.nature.org/climate/clean-grid-lca-2025",
+    "chunk_index": 0,
+    "char_start": 0,
+    "char_end": 245,
+    "text": "Comparative lifecycle analysis confirms sodium-ion stationary storage achieves 19% to 22% lower cradle-to-gate greenhouse gas emissions than LFP when manufactured on coal-heavy grids, narrowing to 11% when factories run on renewable electricity."
+  },
+  "ba186f1bce#0": {
+    "span_id": "ba186f1bce#0",
+    "url": "https://energy.mit.edu/research/sodium-ion-cycle-life-2026",
+    "chunk_index": 0,
+    "char_start": 0,
+    "char_end": 572,
+    "text": "Independent laboratory cycling tests at MIT show commercial Prussian-white and polyanionic sodium-ion utility cells achieving 4,200 full equivalent cycles at 80% state-of-health retention, compared to 6,000 cycles for modern grid-grade LFP cells. Round-trip DC efficiency averages 87% for sodium-ion versus 92% for LFP.\nHowever, sodium-ion cells retain 88% of rated discharge capacity at -20 degrees Celsius without auxiliary heating, whereas LFP cells drop below 65% capacity without active thermal conditioning, reducing parasitic HVAC loads in cold-climate substations."
+  },
+  "0f887a2f21#0": {
+    "span_id": "0f887a2f21#0",
+    "url": "https://www.stanford.edu/precourt/storage/sodium-cycle-contradiction-2025",
+    "chunk_index": 0,
+    "char_start": 0,
+    "char_end": 471,
+    "text": "Contrary to optimistic lab claims of 4,200+ cycles, field telemetry from three pilot substations studied by Stanford researchers found first-generation layered-oxide sodium-ion packs degraded to 80% capacity after only 2,100 full equivalent cycles under high-rate frequency regulation.\nResearchers attribute the gap to phase transitions in layered-oxide cathodes during rapid 1C charge-discharge swings, recommending polyanionic cathodes for high-cycle grid applications."
+  },
+  "4913b0709e#0": {
+    "span_id": "4913b0709e#0",
+    "url": "https://www.epri.com/research/bess-round-trip-efficiency-2025",
+    "chunk_index": 0,
+    "char_start": 0,
+    "char_end": 259,
+    "text": "Across 42 monitored utility substations, AC-to-AC round-trip efficiency including inverter and cooling losses averaged 85.4% for LFP installations and 81.2% for early sodium-ion deployments, though cold-weather sites narrowed the gap to 1.5 percentage points."
+  },
+  "faaf580e11#0": {
+    "span_id": "faaf580e11#0",
+    "url": "https://www.nrel.gov/docs/fy26/battery-recycling-recovery-rates",
+    "chunk_index": 0,
+    "char_start": 0,
+    "char_end": 551,
+    "text": "NREL technoeconomic modeling demonstrates that hydrometallurgical recycling of LFP batteries recovers 91% of lithium and 96% of iron-phosphate precursor material, yet operates at a net processing deficit of 18 USD per kWh without tipping fees because LFP contains no high-value cobalt or nickel.\nFor sodium-ion cells, direct cathode regeneration and aluminum current collector recovery lower mechanical shredding costs by 22%, but low intrinsic raw material value means recycling requires extended producer responsibility (EPR) mandates to break even."
+  },
+  "54184dcb9e#0": {
+    "span_id": "54184dcb9e#0",
+    "url": "https://www.epa.gov/hw/battery-recycling-profitability-2025",
+    "chunk_index": 0,
+    "char_start": 0,
+    "char_end": 422,
+    "text": "Unlike conventional hydrometallurgical shredding that operates at a net loss, pilot direct-recycling facilities audited by the EPA achieved a positive net operating margin of 12 USD per kWh on end-of-life stationary LFP modules by relithiating intact cathode crystal structures without acid leaching.\nDirect recycling also cuts chemical reagent waste by 70% compared to pyrometallurgical and hydrometallurgical flowsheets."
+  },
+  "d74adfbc7c#0": {
+    "span_id": "d74adfbc7c#0",
+    "url": "https://www.iea.org/reports/grid-battery-storage-economics-2025",
+    "chunk_index": 0,
+    "char_start": 0,
+    "char_end": 509,
+    "text": "Installed turnkey capital costs for 4-hour utility LFP systems reached 215 USD per kWh in late 2025. First-generation sodium-ion container systems are currently priced at 195 to 230 USD per kWh due to smaller gigafactory scale, but bill-of-materials analysis projects sodium-ion cell costs falling 24% below LFP once annual sodium-ion manufacturing exceeds 100 GWh.\nGrid-integration studies across ERCOT and CAISO show 4-hour battery installations curtail peak gas-peaker dispatch by 32% during evening ramps."
+  },
+  "7ad42734ef#0": {
+    "span_id": "7ad42734ef#0",
+    "url": "https://www.oxford.edu/energy/critical-minerals-sodium-2026",
+    "chunk_index": 0,
+    "char_start": 0,
+    "char_end": 235,
+    "text": "Soda ash (sodium carbonate) reserves exceed global lithium reserves by more than 400x and are geographically diversified across North America, Asia, and Europe, insulating grid storage projects from single-country refining bottlenecks."
+  },
+  "8bb76724a5#0": {
+    "span_id": "8bb76724a5#0",
+    "url": "https://www.irena.org/publications/2025/grid-integration-storage",
+    "chunk_index": 0,
+    "char_start": 0,
+    "char_end": 498,
+    "text": "Utility-scale battery systems equipped with grid-forming inverters provide synthetic inertia within 20 milliseconds of frequency disturbances. Because sodium-ion packs have lower volumetric energy density (140 Wh/kg vs 185 Wh/kg for LFP), sodium-ion substations require roughly 28% more land footprint per MWh installed.\nSafety testing shows sodium-ion cells can be transported and stored at 0 volts without copper dissolution, eliminating thermal runaway risks during shipping and decommissioning."
+  },
+  "fa3245f630#0": {
+    "span_id": "fa3245f630#0",
+    "url": "https://www.sandia.gov/ess/safety-thermal-runaway-2025",
+    "chunk_index": 0,
+    "char_start": 0,
+    "char_end": 294,
+    "text": "Nail-penetration and overcharge abuse testing at Sandia National Laboratories shows both LFP and sodium-ion cells exhibit substantially higher thermal runaway onset temperatures (above 240 degrees Celsius) than NMC chemistries, cutting fire-suppression spacing requirements in urban BESS sites."
+  },
+  "c33ce457eb#0": {
+    "span_id": "c33ce457eb#0",
+    "url": "https://www.nist.gov/itl/ssd/ai-code-security-study-2025",
+    "chunk_index": 0,
+    "char_start": 0,
+    "char_end": 337,
+    "text": "Controlled enterprise code-audit benchmarks by NIST found that unreviewed AI-generated code snippets introduced CWE-classified security vulnerabilities (such as SQL injection and insecure deserialization) in 29% of security-sensitive tasks, dropping to 6% when paired with automated SAST gates and mandatory security-focused peer review."
+  },
+  "ad8405045a#0": {
+    "span_id": "ad8405045a#0",
+    "url": "https://www.acm.org/publications/code-churn-ai-assistants-2025",
+    "chunk_index": 0,
+    "char_start": 0,
+    "char_end": 293,
+    "text": "Analysis of 180 million lines of enterprise code published in ACM found that repositories with heavy AI autocomplete adoption experienced a 34% increase in 14-day code churn (lines reverted or rewritten within two weeks) and a 2.1x rise in copy-pasted code blocks compared to pre-AI baselines."
+  },
+  "f9fd9f5eed#0": {
+    "span_id": "f9fd9f5eed#0",
+    "url": "https://cs.stanford.edu/research/enterprise-ai-productivity-2026",
+    "chunk_index": 0,
+    "char_start": 0,
+    "char_end": 315,
+    "text": "A 9-month randomized controlled trial across three Fortune 500 engineering organizations (4,800 developers) measured a 21.4% increase in weekly merged pull requests for tasks involving boilerplate, unit tests, and API integrations. Junior developers gained 27% speed improvements while senior architects gained 11%."
+  },
+  "43eb0e236f#0": {
+    "span_id": "43eb0e236f#0",
+    "url": "https://www.cisa.gov/guidance/secure-ai-coding-2026",
+    "chunk_index": 0,
+    "char_start": 0,
+    "char_end": 272,
+    "text": "CISA recommends treating AI coding assistants as untrusted third-party contributors: disable training-data telemetry on proprietary repositories, run automated secret scanning pre-commit, and require human architectural sign-off on authentication and cryptography modules."
+  },
+  "819e055509#0": {
+    "span_id": "819e055509#0",
+    "url": "https://www.berkeley.edu/labs/storage-recycling-policy-2025",
+    "chunk_index": 0,
+    "char_start": 0,
+    "char_end": 286,
+    "text": "Mandatory digital battery passports and recycled-content floors (12% recycled lithium by 2031 in the EU) create guaranteed off-take demand for stationary LFP recyclers, stabilizing secondary material pricing even when virgin lithium carbonate prices dip below 12,000 USD per metric ton."
+  }
+}

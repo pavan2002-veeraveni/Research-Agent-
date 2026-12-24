@@ -1,0 +1,13 @@
+{
+  "id": "cong_10",
+  "url": "https://private-toll-data.com/restricted/metrics",
+  "title": "Private Toll Metrics",
+  "published": "2026-01-01",
+  "robots_allowed": false,
+  "topic": "congestion",
+  "tags": [
+    "robots-denied",
+    "congestion"
+  ],
+  "html": "<article><h1>Denied</h1><p>Disallowed by robots.txt.</p></article>"
+}

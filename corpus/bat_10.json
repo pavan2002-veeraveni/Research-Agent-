@@ -1,0 +1,16 @@
+{
+  "id": "bat_10",
+  "url": "https://www.nature.org/climate/clean-grid-lca-2025",
+  "title": "Lifecycle Carbon Footprints of Stationary Energy Storage",
+  "published": "2025-06-19",
+  "robots_allowed": true,
+  "topic": "batteries",
+  "tags": [
+    "lifecycle",
+    "emissions",
+    "carbon",
+    "sodium-ion",
+    "lfp"
+  ],
+  "html": "<article><h1>Lifecycle Carbon Footprints</h1><p>Comparative lifecycle analysis confirms sodium-ion stationary storage achieves 19% to 22% lower cradle-to-gate greenhouse gas emissions than LFP when manufactured on coal-heavy grids, narrowing to 11% when factories run on renewable electricity.</p></article>"
+}
